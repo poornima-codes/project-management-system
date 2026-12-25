@@ -1,0 +1,9 @@
+target/
+node_modules/
+dist/
+.env
+*.mv.db
+*.trace.db
+.idea/
+.vscode/
+.DS_Store
